@@ -1,0 +1,24 @@
+.title{
+    padding-bottom: 20px;
+    font-size: 20px;
+    
+}
+
+.breadCrumbs {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.breadCrumbs div {
+    margin-right: 20px;
+}
+
+.descriptionPage div{
+    text-align: start;
+}
+.descriptionPage {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}

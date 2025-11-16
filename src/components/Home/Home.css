@@ -1,0 +1,41 @@
+.list {
+    min-height: 200px;
+    margin-top: 50px;
+}
+
+.list ul li div.taskName{
+
+    font-size: 18px;
+}
+
+.list ul li div.readMore{
+    font-size: 12px;
+}
+
+.list ul li div div{
+    padding-left: 10px;
+}
+
+.list ul li div {
+    display: flex;
+    text-align: left;
+}
+
+.searchBlock {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 30px;
+}
+
+.searchBlock input {
+    width: 400px;
+    height: 40px;
+    font-family: arial;
+    font-size: 14px;
+}
+
+.searchBlock div {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}

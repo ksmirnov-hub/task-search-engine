@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "name": "Frontend project setup",
+      "description": "Software development entails a lot of work like building new features, fixing bugs, infrastructure maintenance, keeping track of dependencies, phasing deprecated solutions out, etc. All of this works even without considering product, people, or operations"
+    },
+    {
+      "id": 2,
+      "name": "UI component development",
+      "description": "Custom UI components can significantly enhance user experience in your iOS applications. They allow developers to create unique, reusable, and interactive elements that can be tailored to the specific needs of the app or users. In this tutorial, we will discuss how to create custom UI components using Swift and Xcode and some best practices for incorporating them into your app."
+    },
+    {
+      "id": 3,
+      "name": "Integration with the backend API ",
+      "description": "Frontend-backend integration involves creating a bridge between the part of a web application users see and interact with (frontend) and the part that handles data processing, logic, and storage (backend). The frontend sends data requests to the backend, which processes these requests and returns the relevant data, allowing for dynamic user interactions. RESTful APIs are one of the most popular methods for managing this integration, especially when using frameworks like Django in Python"
+    },
+    {
+      "id": 4,
+      "name": "Writing integration tests",
+      "description": "Integration testing plays an important role in the application development cycle by verifying the end-to-end behavior of a system"
+    },
+    {
+      "id": 5,
+      "name": "Frontend performance Optimization",
+      "description": "In the fast-paced world of modern web development, performance is key to delivering excellent user experiences. A slow-loading or laggy interface can lead to frustrated users and higher bounce rates.This blog will explore essential strategies to optimize frontend performance, covering concepts like selective rendering, code splitting, dynamic imports, and more."
+    }
+  ]
