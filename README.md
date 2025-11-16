@@ -6,8 +6,8 @@ npm install
 
 npm run dev
 
--- test
+-- test:
 npm run jest
 
---lint
+-- lint:
 npm run lint
